@@ -1,0 +1,153 @@
+{
+  "MTL1002": {
+    "attempts": [],
+    "concepts": [],
+    "notes": []
+  },
+  "COL1002": {
+    "attempts": [],
+    "concepts": [
+      {
+        "name": "Connected component of a vertex",
+        "definition": "the subgraph of the garph G induced by the vertices reachable by vertex v",
+        "example": "_",
+        "counterexample": "_"
+      },
+      {
+        "name": "Connected component of a graph",
+        "definition": "the connected component of any one of its vertex",
+        "example": "_",
+        "counterexample": "_"
+      },
+      {
+        "name": "connected graph  and disconnected graph",
+        "definition": "if the graph has only one component ,then it is called a connected graph ; else it is called disconnected graph",
+        "example": "_",
+        "counterexample": "_"
+      },
+      {
+        "name": "l-edge-connected graph",
+        "definition": "graph which has at least two vertices and all the graphs resulting from G by removing <l edges from G are all connected",
+        "example": "a graph with>=2 vertices is 1-edge-coonnected iff it is a connected graph",
+        "counterexample": "_"
+      },
+      {
+        "name": "Edge connectivity",
+        "definition": "the largest l for which the garph G is l-edge-connected",
+        "example": "the edge connectivity of a complete graph of order n is n-1.\"Proof\"-{By construction, by proving that |F|>=n-1 and G is not n-edge-connected (F is the set of the removed edges such that the graph G is disconnected)}",
+        "counterexample": "_"
+      },
+      {
+        "name": "k-vertex-connected graph",
+        "definition": "if the gpaph has >k vertices and every induced subgraph resulting from G after removing <k vertices is connected",
+        "example": "_",
+        "counterexample": "_"
+      },
+      {
+        "name": "vertex connectivity of a graph",
+        "definition": "the largest k for which the graph G is k-vertex-connected",
+        "example": "vertex connectivity of a non-empty complete graph is n-1",
+        "counterexample": "_"
+      },
+      {
+        "name": "Euler Tour",
+        "definition": "A close walk that traverse every edge of a graph exactly once",
+        "example": "a eulerian graph must be connected",
+        "counterexample": "-"
+      },
+      {
+        "name": "Poset",
+        "definition": "a set (A,R) such that R is the relation defined over A is called a partial order set if the relation is reflexive , antisymmetric and transitive",
+        "example": "(N,divisibility) , (N,<=)",
+        "counterexample": "(N,<) (since the relation is not reflexive)"
+      },
+      {
+        "name": "Partial order",
+        "definition": "A relation R on A,A such that R is reflexive, antisymmetric(i.e., if aRb and bRa then a=b ) and transitive",
+        "example": "R = {(A,B)| A is subset of B}",
+        "counterexample": "{(A,B)| A is proper subset of B} (since, not reflexive)"
+      },
+      {
+        "name": "Total order",
+        "definition": "A partial order on A such that for all a,b in A either aRb or bRa ",
+        "example": "R = {(A,B)| A is subset of B}",
+        "counterexample": "a partial order R on A = {a,b,c,d} , R = {(a,a),(b,b),(c,c),(d,d),(a,c),(d,e),(c,b)}"
+      },
+      {
+        "name": "Lattice",
+        "definition": "A partial order in which for every two elements  x,y the lub and glb exist",
+        "example": "every total order is a lattice but need not be a complete lattice",
+        "counterexample": "-"
+      },
+      {
+        "name": "Complete Lattice",
+        "definition": "A lattice in which for every subset of X ,the meet and join exist",
+        "example": "a finite lattice is a complete lattice",
+        "counterexample": "the poset {N,divides} is a lattice but not a complete lattice"
+      },
+      {
+        "name": "Equivalence class",
+        "definition": "{y in S|xRy} = {y in S|yRx} is called the equivalence class of x under the eqivalence relation R. ",
+        "example": "The set of equivalence classes of all teh elements of S is called teh quotient",
+        "counterexample": "-"
+      }
+    ],
+    "notes": [
+      {
+        "topic": "connectivity",
+        "imp_points": "Empty graph is not connected\nThe connected component set of two vertices v1 , v2 is either the same or disjoint\nfor any two vertices z1,z2 in connected component of a vertex, there exist a path between z1 and z2\nA connected component of a graph is the maximall connected subgraph of that graph\nlet G be a graph and v be a vertex of it. G is the induced subgraph formed by deleting the vertex v from G. if G' is connected then G is also a connected graph.\nClaim: the vertices of a connected graph can be listed say as v1,v2,....vn such that for each i in {1,2,...,n} the subgraph of G induced by v1,...vi is connected.  proof template used-{1.by construction, 2.using WOP, 3.by induction on i}"
+      },
+      {
+        "topic": "Edge connectivity",
+        "imp_points": "every graph with >=2 vertices is a 0-edge-connected graph\na graph with >=2 vertices is 1-edge-connected iff it is connected\na graph having >=2 vertices has 0 edge connectivity iff it is disconnected\na complete graph over n(n>=2) has edge connectivity = n-1"
+      },
+      {
+        "topic": "Vertex-Connectivity",
+        "imp_points": "every non-empty graph is 0-vertex-connected\na non-empty graph is i-vertex-connected iff it is connected"
+      },
+      {
+        "topic": "Tree",
+        "imp_points": "no. of edges = no. of vertices-1 {proof:By induction on number of vertices that it contain, by using the theorem that each vertices of a connected graph can be ordered such that Gi induced by {v1,v2,....vi} is also connected}\nfor a graph G - {1.it is a tree , 2.it contains a unique path between any of its two vertices , 3.it is minimally connected , 4.it is maximally acyclic} all of the 4 are equivalent\nfor a tree T and a graph G , if delta(G) >= (#vertices of T)-1 then T is isomorphic to a subgraph of G{Proof: first-(Ordering the vertices of T such that Ti is also a tree => there exist a unique neighbour of vi in {v1,v2,....vi-1) for all i>=2. second-by costruction, defining a transformationf such that f(vi) = wi and wi is an arbirary neighbour of wji other than w1,w2,..wi-1 , we can definetely find such a neighbour in G due to the min degree constraint}"
+      },
+      {
+        "topic": "Euler tour",
+        "imp_points": "A eulerian graph must be connected\nin a eulerian graph the degree of each vertex is even(proof- 1.must exit a vertex as many times as you enter tat vertex, 2.each entry or exit use a distinct edge, 3.all the edges must be traversed)\na connected graph in which the degree of each of its vertex is even is a eulerian graph{Proof: first-prove that the graph must contain a cycle{degree of a vertex>=2 => sum of derees>=2*#vertices => #edges>=#vertices} due to the presence of a cycle , we can say that there must exist a close walk that traverses each edge at most once. Then choose such longest walk, let e be the edge that is not traversed by the walk W chosen and then prove by WOP}"
+      },
+      {
+        "topic": "Walks and Paths",
+        "imp_points": "every graph G contains a path of length at least the minimum degree of G\nLet G = {V,E} is a graph such that - 1. G contains a path of length >= minimum degree of G , 2. {If} minimum degree of G >1 {Then} G contains aee +1"
+      },
+      {
+        "topic": "Partial orders1",
+        "imp_points": "Incomparable elements: a,b in A such are said to be incomparable under R such that aR\\b and bR\\a\nChain: B such that B is the subset of A and for all a,b in B either aRb or bRa\nAntichain: B such that B is a subset of A and for all a,b in B , if a!=b => aR\\b and bR\\a\nlet R be a patial order over A (i.e., (A,R) is a poset). An element a in A is said to be:\nminimal element : if there does not exist any b in A such that bRa\nminimum element : if for all b in A aRb\nmaximal element : if there does not exist any b in A such that aRb\nmaximum element : if for all b in A bRa"
+      },
+      {
+        "topic": "Partial orders2",
+        "imp_points": "*Claim1 : Every partial order on a finite non empty set has at least one mnimal element and at least one maximal element. {Proof: By strong induction}\n*Claim2 : A partial order can have at most one minimum element and at most one maximum element {Proof: By contradiction ,i.e., if a and b are the two minimum elements then a = b}\nDefinitions: 1.Immediate predecessor: In a partial order a is said to be the immediate predecessor of b if aRb , a!=b and there does not exist any c in A such that aRc and cRb. In such case b is said to be the immediate successor of a\nThe set of all such pairs (a,b) such that a is the immediate predecessor of b is called a Hasse Diagram of the partial order (A,R)\nLower bound of any subset S of a aprtial order X is defined as a such that for all b in S a<=b\ngreatest lower bound of the S: a such that a is the lower bound of S and for all lower bounds c of S, c<=a\n*Claim: suppose (X,<=) is a poset and T is its maximum and suppose every non empty subset of the X has a glb, then this poset is a complete lattice.{Proof:By Construction:to prove that every subset Y of X has a lub- first let U be the set of all the upper bounds of Y , then g be the glb of Y=>for all u in U, g<=u. Also for all y in Y and for all u in U, y<=u y are the lower bounds of U , therefore by the def of glb, y<=g => g is upperbound of Y and as shown earlier that g<=u i.e. g<=(all the upper bounds of Y)=>g is the lub of Y}"
+      },
+      {
+        "topic": "{The properties of meet and join of a lattice}",
+        "imp_points": "1.Commutativity: avb = bva {Proof: both equal to V{a,b}}\n2.Associativity: av(bvc) = (avb)vc {Proof: try to infer the same arguement as for the above one, by the def of meet and join}\n3.Idempotance: ava = a^a = a{Proof: By def of meet and join}\n4.Absorption: (aVb)^a = a , (a^b)Va = a\n5.Consistency: a<=b iff aVb==b iff a^b==a"
+      },
+      {
+        "topic": "Equivalence class",
+        "imp_points": "let R is the eqivalence relation on set X, then for all x,y in X, xRy iff [x]R = [y]R {Proof: for a z in [x], zRx, hence by transitivity zRy => z in [y] => [x]<=[y]. Sand by the similar symmetric argument, [y]<=[x]}\n{properties ofo equivalence class under a equivalence relation R on a set X}-- 1.[x]!={}, 2.[x]=[y] or [x]^[y]={} for all x,y in X, 3.U([x])= X"
+      }
+    ]
+  },
+  "ELL1205": {
+    "attempts": [],
+    "concepts": [],
+    "notes": []
+  },
+  "CML1001": {
+    "attempts": [],
+    "concepts": [],
+    "notes": [
+      {
+        "topic": "The Hydrogen Atom",
+        "imp_points": "[Probability] of finding an electron between r and r+dr in H-atom is given by R^2(r)r^2dr. hence for example this probability is P = 4r 2e-3ao2rfaodr . And this is the contrary to the [BOHR's Model] which fixes a obit for an electron at a fixed distance from the nucleus to move in.\nno. of nodes in radial function = n-l-1 (r=0 is not cnsidered as a node)"
+      }
+    ]
+  }
+}
